@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-26",
+  "status": "passed",
+  "original_source_files_verified": 820,
+  "original_standalone_images": 314,
+  "rendered_pdf_pages": 401,
+  "source_repositories": 5,
+  "extra_saved_prelab": "Electronics-II-Lab-05-Feedback-and-PWM/docs/prelab-library-final.pdf",
+  "checks": [
+    "All original file sizes, Git blob SHAs, and SHA-256 digests match.",
+    "Every declared PDF page image exists and passes an image integrity check.",
+    "Original source commits are retained as parents.",
+    "Lab 05 has no separately supplied bench report; existing prelabs and simulations are labeled accurately."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "pdf": "docs/prelab-submitted.pdf",
+  "pdf_sha256": "2184f5a71523393409e32e2b87e949710c44298c65ae5ced5145d84ca0070f3e",
+  "page_count": 19,
+  "render_dpi": 144,
+  "pages": [
+    {
+      "page": 1,
+      "image": "galleries/prelab-submitted/page-001.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 2,
+      "image": "galleries/prelab-submitted/page-002.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 3,
+      "image": "galleries/prelab-submitted/page-003.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 4,
+      "image": "galleries/prelab-submitted/page-004.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 5,
+      "image": "galleries/prelab-submitted/page-005.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 6,
+      "image": "galleries/prelab-submitted/page-006.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 7,
+      "image": "galleries/prelab-submitted/page-007.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 8,
+      "image": "galleries/prelab-submitted/page-008.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 9,
+      "image": "galleries/prelab-submitted/page-009.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 10,
+      "image": "galleries/prelab-submitted/page-010.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 11,
+      "image": "galleries/prelab-submitted/page-011.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 12,
+      "image": "galleries/prelab-submitted/page-012.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 13,
+      "image": "galleries/prelab-submitted/page-013.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 14,
+      "image": "galleries/prelab-submitted/page-014.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 15,
+      "image": "galleries/prelab-submitted/page-015.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 16,
+      "image": "galleries/prelab-submitted/page-016.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 17,
+      "image": "galleries/prelab-submitted/page-017.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 18,
+      "image": "galleries/prelab-submitted/page-018.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 19,
+      "image": "galleries/prelab-submitted/page-019.jpg",
+      "original_text_available": true
+    }
+  ]
+}

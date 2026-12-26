@@ -6608,7 +6608,7 @@
       ]
     }
   ],
-  "history": "Original source main-branch commits will be retained as merge parents of the consolidated commit.",
+  "history": "Every original main-branch tip is a direct parent of the consolidated commit; its original ancestors remain reachable.",
   "additional_documents": [
     {
       "source": "saved files /ElecLab2/Lab5_PreReport_Shamsaei_402101996_Final.pdf",

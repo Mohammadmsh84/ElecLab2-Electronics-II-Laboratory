@@ -1,0 +1,23 @@
+{
+  "pdf": "docs/handout.pdf",
+  "pdf_sha256": "177aad8dfea6127697bbae42de486dddcb4e7ed2afb524320d6951bf24f2e989",
+  "page_count": 3,
+  "render_dpi": 144,
+  "pages": [
+    {
+      "page": 1,
+      "image": "galleries/handout/page-001.jpg",
+      "original_text_available": false
+    },
+    {
+      "page": 2,
+      "image": "galleries/handout/page-002.jpg",
+      "original_text_available": false
+    },
+    {
+      "page": 3,
+      "image": "galleries/handout/page-003.jpg",
+      "original_text_available": false
+    }
+  ]
+}

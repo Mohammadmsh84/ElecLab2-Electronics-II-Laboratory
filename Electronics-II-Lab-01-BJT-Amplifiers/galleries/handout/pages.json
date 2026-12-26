@@ -1,0 +1,28 @@
+{
+  "pdf": "docs/handout.pdf",
+  "pdf_sha256": "0788c7c2c55e3a39774cdff5956e22b0305b8efadb75204ebe1187de1bce02f9",
+  "page_count": 4,
+  "render_dpi": 144,
+  "pages": [
+    {
+      "page": 1,
+      "image": "galleries/handout/page-001.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 2,
+      "image": "galleries/handout/page-002.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 3,
+      "image": "galleries/handout/page-003.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 4,
+      "image": "galleries/handout/page-004.jpg",
+      "original_text_available": true
+    }
+  ]
+}

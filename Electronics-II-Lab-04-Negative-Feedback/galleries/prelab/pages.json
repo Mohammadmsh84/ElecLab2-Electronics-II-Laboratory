@@ -1,0 +1,178 @@
+{
+  "pdf": "docs/prelab.pdf",
+  "pdf_sha256": "3b809ca634eaf02e9aac51bed5ecb77933c3e3c463636b296b38ee913662231e",
+  "page_count": 34,
+  "render_dpi": 144,
+  "pages": [
+    {
+      "page": 1,
+      "image": "galleries/prelab/page-001.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 2,
+      "image": "galleries/prelab/page-002.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 3,
+      "image": "galleries/prelab/page-003.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 4,
+      "image": "galleries/prelab/page-004.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 5,
+      "image": "galleries/prelab/page-005.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 6,
+      "image": "galleries/prelab/page-006.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 7,
+      "image": "galleries/prelab/page-007.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 8,
+      "image": "galleries/prelab/page-008.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 9,
+      "image": "galleries/prelab/page-009.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 10,
+      "image": "galleries/prelab/page-010.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 11,
+      "image": "galleries/prelab/page-011.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 12,
+      "image": "galleries/prelab/page-012.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 13,
+      "image": "galleries/prelab/page-013.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 14,
+      "image": "galleries/prelab/page-014.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 15,
+      "image": "galleries/prelab/page-015.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 16,
+      "image": "galleries/prelab/page-016.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 17,
+      "image": "galleries/prelab/page-017.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 18,
+      "image": "galleries/prelab/page-018.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 19,
+      "image": "galleries/prelab/page-019.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 20,
+      "image": "galleries/prelab/page-020.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 21,
+      "image": "galleries/prelab/page-021.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 22,
+      "image": "galleries/prelab/page-022.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 23,
+      "image": "galleries/prelab/page-023.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 24,
+      "image": "galleries/prelab/page-024.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 25,
+      "image": "galleries/prelab/page-025.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 26,
+      "image": "galleries/prelab/page-026.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 27,
+      "image": "galleries/prelab/page-027.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 28,
+      "image": "galleries/prelab/page-028.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 29,
+      "image": "galleries/prelab/page-029.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 30,
+      "image": "galleries/prelab/page-030.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 31,
+      "image": "galleries/prelab/page-031.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 32,
+      "image": "galleries/prelab/page-032.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 33,
+      "image": "galleries/prelab/page-033.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 34,
+      "image": "galleries/prelab/page-034.jpg",
+      "original_text_available": true
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "pdf": "docs/prelab-library-final.pdf",
+  "pdf_sha256": "e19eac0e6ed9b8bf6a0193afb333bf8521ba47de67e22e66fd7ec3f808fdfbf4",
+  "page_count": 17,
+  "render_dpi": 144,
+  "pages": [
+    {
+      "page": 1,
+      "image": "galleries/prelab-library-final/page-001.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 2,
+      "image": "galleries/prelab-library-final/page-002.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 3,
+      "image": "galleries/prelab-library-final/page-003.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 4,
+      "image": "galleries/prelab-library-final/page-004.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 5,
+      "image": "galleries/prelab-library-final/page-005.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 6,
+      "image": "galleries/prelab-library-final/page-006.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 7,
+      "image": "galleries/prelab-library-final/page-007.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 8,
+      "image": "galleries/prelab-library-final/page-008.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 9,
+      "image": "galleries/prelab-library-final/page-009.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 10,
+      "image": "galleries/prelab-library-final/page-010.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 11,
+      "image": "galleries/prelab-library-final/page-011.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 12,
+      "image": "galleries/prelab-library-final/page-012.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 13,
+      "image": "galleries/prelab-library-final/page-013.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 14,
+      "image": "galleries/prelab-library-final/page-014.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 15,
+      "image": "galleries/prelab-library-final/page-015.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 16,
+      "image": "galleries/prelab-library-final/page-016.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 17,
+      "image": "galleries/prelab-library-final/page-017.jpg",
+      "original_text_available": true
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "pdf": "docs/report-earlier.pdf",
+  "pdf_sha256": "7f79ed880ef117f0c34cf1b0860be3db3ddcff0b3b37b98d634b36ee1540794b",
+  "page_count": 22,
+  "render_dpi": 144,
+  "pages": [
+    {
+      "page": 1,
+      "image": "galleries/report-earlier/page-001.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 2,
+      "image": "galleries/report-earlier/page-002.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 3,
+      "image": "galleries/report-earlier/page-003.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 4,
+      "image": "galleries/report-earlier/page-004.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 5,
+      "image": "galleries/report-earlier/page-005.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 6,
+      "image": "galleries/report-earlier/page-006.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 7,
+      "image": "galleries/report-earlier/page-007.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 8,
+      "image": "galleries/report-earlier/page-008.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 9,
+      "image": "galleries/report-earlier/page-009.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 10,
+      "image": "galleries/report-earlier/page-010.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 11,
+      "image": "galleries/report-earlier/page-011.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 12,
+      "image": "galleries/report-earlier/page-012.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 13,
+      "image": "galleries/report-earlier/page-013.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 14,
+      "image": "galleries/report-earlier/page-014.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 15,
+      "image": "galleries/report-earlier/page-015.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 16,
+      "image": "galleries/report-earlier/page-016.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 17,
+      "image": "galleries/report-earlier/page-017.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 18,
+      "image": "galleries/report-earlier/page-018.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 19,
+      "image": "galleries/report-earlier/page-019.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 20,
+      "image": "galleries/report-earlier/page-020.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 21,
+      "image": "galleries/report-earlier/page-021.jpg",
+      "original_text_available": true
+    },
+    {
+      "page": 22,
+      "image": "galleries/report-earlier/page-022.jpg",
+      "original_text_available": true
+    }
+  ]
+}

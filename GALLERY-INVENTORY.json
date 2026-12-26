@@ -1,0 +1,37 @@
+[
+  {
+    "experiment": "Electronics-II-Lab-01-BJT-Amplifiers",
+    "original_standalone_images": 59,
+    "pdf_documents": 3,
+    "pdf_pages_including_revisions": 45,
+    "rendered_unique_pages": 45
+  },
+  {
+    "experiment": "Electronics-II-Lab-02-Multistage-Amplifier",
+    "original_standalone_images": 43,
+    "pdf_documents": 5,
+    "pdf_pages_including_revisions": 84,
+    "rendered_unique_pages": 84
+  },
+  {
+    "experiment": "Electronics-II-Lab-03-Power-Amplifiers",
+    "original_standalone_images": 77,
+    "pdf_documents": 5,
+    "pdf_pages_including_revisions": 101,
+    "rendered_unique_pages": 101
+  },
+  {
+    "experiment": "Electronics-II-Lab-04-Negative-Feedback",
+    "original_standalone_images": 69,
+    "pdf_documents": 5,
+    "pdf_pages_including_revisions": 97,
+    "rendered_unique_pages": 97
+  },
+  {
+    "experiment": "Electronics-II-Lab-05-Feedback-and-PWM",
+    "original_standalone_images": 66,
+    "pdf_documents": 5,
+    "pdf_pages_including_revisions": 74,
+    "rendered_unique_pages": 74
+  }
+]
