@@ -5,7 +5,7 @@ Mohammad Mahdi Shamsaei
 
 This experiment follows three feedback paths. An emitter resistor limits bias drift, a Schmitt trigger switches a timing capacitor between two thresholds, and a resistor around a two-stage amplifier changes its gain and bandwidth. The pre-lab includes two revisions of the last amplifier. Their operating points and output plots are separated below.
 
-[Handout](docs/handout.pdf) · [Pre-lab](docs/prelab.pdf) · [Submitted pre-lab](docs/prelab-submitted.pdf) · [Calculation notes](docs/prelab-calculations.pdf)
+[Handout](docs/handout.pdf) · [Pre-lab](docs/prelab.pdf) · [Final saved pre-lab](docs/prelab-library-final.pdf) · [Submitted pre-lab](docs/prelab-submitted.pdf) · [Calculation notes](docs/prelab-calculations.pdf)
 
 [Reproduction](#reproduction) · [Raw data](#simulation-data) · [Complete file index](FILES.md)
 
